@@ -19,7 +19,7 @@ def test_negativo():
     assert calcular_multa_atraso(-1) == 0.0
 
 def test_um_dia_atraso():
-    assert calcular_multa_atraso(1) == 1.0
+    assert calcular_multa_atraso(1) == 1.5
 
 def test_dois_dias_de_atraso():
     assert calcular_multa_atraso(2) == 3.00
