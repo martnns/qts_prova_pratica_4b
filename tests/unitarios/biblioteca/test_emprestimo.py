@@ -47,3 +47,29 @@ def test_nove_dias_de_atraso():
 
 def test_dez_dias_de_atraso():
     assert calcular_multa_atraso(10) == 35.00
+
+
+
+def test_desconto_professor():
+    assert calcular_multa_atraso(4, "professor") == 3.0
+
+
+def test_professor_com_atraso_de_dez_dias():
+    assert calcular_multa_atraso(10, "professor") == 17.5
+
+
+def test_professor_com_espacos_no_nome():
+    assert calcular_multa_atraso(4, " Professor ") == 3.0
+
+
+def test_professor_com_letras_maiusculas():
+    assert calcular_multa_atraso(4, "PROFESSOR") == 3.0
+
+
+def test_desconto_funcionario():
+    assert calcular_multa_atraso(10, "funcionario") == 28.0
+
+
+def test_limite_maximo_da_multa():
+    assert calcular_multa_atraso(25, "aluno") == 60.0
+
